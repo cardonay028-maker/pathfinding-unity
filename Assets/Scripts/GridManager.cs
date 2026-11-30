@@ -11,7 +11,7 @@ public class GridManager : MonoBehaviour
     public int costoPantano = 20;
 
     public bool mostrarGizmos = true;
-    public List<Node> ultimaRuta;
+    [System.NonSerialized] public List<Node> ultimaRuta;
 
     Node[,] grid;
     int celdasX, celdasY;
